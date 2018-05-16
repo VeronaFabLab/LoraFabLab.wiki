@@ -1,1 +1,22 @@
 Welcome to the LoraFabLab wiki!
+
+## Scheda RN2483
+* Arduino (per questo esempio è stato utilizzato Arduino Uno)
+* Antenna integrata nel kit
+* Scheda RN2483
+* Cavetti
+* Cavo USB type B
+* IDE Arduino 
+* Sensore OneWire DS18B20
+* Resistenza 4.7 KOhm
+
+# Configurazione hardware
+## Scheda RN2483
+Per l'utilizzo della scheda RN2483 è necessario utilizzare una scheda Arduino su cui elaborare i dati per poi inviarli successivamente. Con dei cavetti bisogna collegare le seguenti porte sulle due schede in modo da permettere ad Arduino di trasmettere i dati mediante la board RN2483 utilizzando LoRa.
+
+ * RN2xx3 <--> Arduino
+ * Uart TX <--> 10
+ * Uart RX <--> 11
+ * Reset <--> 12
+ * Vcc <--> 3.3V
+ * Gnd <--> Gnd
