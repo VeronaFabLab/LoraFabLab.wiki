@@ -3,6 +3,8 @@ Welcome to the LoraFabLab wiki!
 # Preview
 Documentazione riguardante le schede embedded Pycom "LoPy" e le modalità di trasmissione dati. In questo manuale verranno utilizzate delle scorciatoie sintattiche: con **_LoPy_** o **_scheda_** si intende la **scheda embedded LoPy**, con **_Board_** si intende l'**Expansion Board**.
 
+![Preview](https://www.mediafire.com/convkey/5a13/fuhu439pxfahgmt6g.jpg)
+
 # Prerequisiti
 ## Scheda LoPy
 * Scheda embedded LoPy
@@ -21,7 +23,7 @@ Per l'utilizzo della scheda embedded LoPy è necessario l'assemblaggio su Expans
 
 Il led della LoPy è rivolto verso la presa USB della Expansion Board (verificabile anche direttamente dal pinout stampato sulle schede) ed **è necessario**, per evitare cortocircuiti, collegare sempre l'antenna segnale nel pin a fianco del led della LoPy prima dell'accensione.
 
-![Antenna]()
+![Antenna](https://www.mediafire.com/convkey/5b6a/976h6l1n4d4jflq6g.jpg)
 
 # Configurazione software
 ## Plugin Pymakr
