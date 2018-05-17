@@ -46,6 +46,8 @@ Se non avete ben chiaro come aggiungere le librerie leggete questa piccola guida
 
 Una volta importate le librerie recatevi sulla console TTN e prendete dal vostro dispositivo i parametri per la connessione,una volta copiati sostituite questa parte di codice con i nuovi valori:
 
+![Sezione da cui copiare i parametri](https://raw.githubusercontent.com/VeronaFabLab/LoraFabLab/master/Microchip_rn2903/Immagini/keys.png)
+
 ```
   /*
    * OTAA: initOTAA(String AppEUI, String AppKey);
