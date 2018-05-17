@@ -8,7 +8,7 @@ Per fare questo, nella console cliccare ***Add Application***
 
 * Per l'**Application ID **è necessario scegliere un ID unico ed univoco     composto da lettere minuscole e numeri che non abbia una sequenza di '-' e '_' consecutivi
 
-* Per l' **Add Application**  non sono presenti limitazioni
+* Per l' ** Add Application **  non sono presenti limitazioni
 
 * Lasciare  il checkbox spuntato per registrare in modo automatico l'applicazione alla tua regione di default
 
