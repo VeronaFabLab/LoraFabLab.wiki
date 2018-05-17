@@ -18,7 +18,7 @@ Per l'utilizzo della scheda RN2483 è necessario utilizzare una scheda Arduino s
  * MCLR <--> 12
  * Vcc <--> 3.3V
  * Gnd <--> Gnd
- * --------------------
+ --------------------
  * Sensore OneWire DS18B20 <-> PIN 2 Arduino
 ![Collegamenti tra i due dispositivi](https://raw.githubusercontent.com/VeronaFabLab/LoraFabLab/master/Microchip_rn2903/Immagini/Collegamento.png)
 
