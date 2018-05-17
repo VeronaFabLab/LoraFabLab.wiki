@@ -91,7 +91,6 @@ Connesso a TTN correttamente
  Recupero la temperatura...Temperatura: 22.25--Trasmettendo-->
  Recupero la temperatura...Temperatura: 22.25--Trasmettendo-->
 ```
-Speriamo di esservi stati utili e vi auguriamo di continuare la strada dei Makers
 
 ## Enjoy the firmware and make good things
 
