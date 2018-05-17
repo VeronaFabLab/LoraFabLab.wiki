@@ -2,13 +2,13 @@
 ## Aggiungere un' applicazione
 
 I dispositivi possono comunicare solo con le applicazioni a cui sono registrati. Prima di registrare un dispositivo è necessario creare un' applicazione.
-Per fare questo, nella console cliccare ***Add Application***
+Per fare questo, nella console cliccare *** Add Application ***
 
 ![Schermada di creazione App](https://www.thethingsnetwork.org/docs/applications/add-application.png) 
 
-* Per l'**Application ID **è necessario scegliere un ID unico ed univoco     composto da lettere minuscole e numeri che non abbia una sequenza di '-' e '_' consecutivi
+* Per l' **Application ID** è necessario scegliere un ID unico ed univoco     composto da lettere minuscole e numeri che non abbia una sequenza di '-' e '_' consecutivi
 
-* Per l' ** Add Application **  non sono presenti limitazioni
+* Per l' **Add Application**  non sono presenti limitazioni
 
 * Lasciare  il checkbox spuntato per registrare in modo automatico l'applicazione alla tua regione di default
 
