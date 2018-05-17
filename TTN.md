@@ -1,5 +1,5 @@
-#Confugurazione di TTN
-##Aggiungere un' applicazione
+# Confugurazione di TTN
+## Aggiungere un' applicazione
 
 I dispositivi possono comunicare solo con le applicazioni a cui sono registrati. Prima di registrare un dispositivo è necessario creare un' applicazione.
 Per fare questo, nella console cliccare ***Add Application***
@@ -15,7 +15,7 @@ Per fare questo, nella console cliccare ***Add Application***
 Infine cliccare **Add Application** per completare l'operazione.
 Verrai reidirizzato su una nuova pagina dove potrai generare l'**App EUI** e l'**Access Keys**
 
-##Registrazione di un nuovo disposivo 
+## Registrazione di un nuovo disposivo 
 
 Prima che un dispositivo possa comunicare via TTN è necessario registrarlo all'interno di un'applicazione 
 
