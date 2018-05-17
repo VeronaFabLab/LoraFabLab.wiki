@@ -1,4 +1,4 @@
-# **Guida per scheda cheda RN2483**
+# **Guida per scheda RN2483**
 # Requisiti per la realizzazione
 * Arduino (per questo esempio è stato utilizzato Arduino Uno)
 * Antenna integrata nel kit
