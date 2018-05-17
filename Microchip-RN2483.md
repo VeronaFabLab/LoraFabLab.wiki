@@ -22,7 +22,7 @@ Per l'utilizzo della scheda RN2483 è necessario utilizzare una scheda Arduino s
  * Sensore OneWire DS18B20 <-> PIN 2 Arduino
 ![Collegamenti tra i due dispositivi](https://raw.githubusercontent.com/VeronaFabLab/LoraFabLab/master/Microchip_rn2903/Immagini/Collegamento.png)
 
-# Installazzione del firmware
+# Installazione del firmware
 Una volta aver cablato il vostro Arduino al modulo Microchip_rn2903 scaricate la repository e unzippate la cartella Microchip_rn2903.
 La cartella è strutturata nel seguente modo:
 ```
