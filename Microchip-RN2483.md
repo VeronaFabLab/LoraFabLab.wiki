@@ -19,3 +19,10 @@ Per l'utilizzo della scheda RN2483 è necessario utilizzare una scheda Arduino s
  * Vcc <--> 3.3V
  * Gnd <--> Gnd
 ![Collegamenti tra i due dispositivi](https://raw.githubusercontent.com/VeronaFabLab/LoraFabLab/master/Microchip_rn2903/Immagini/Collegamento.png)
+
+# Installazzione del firmware
+Una volta aver connesso il vostro Arduino al modulo Microchip_rn2903 recatevi nella sezione a lei dedicata all'interno della repository. SCaricate i 
+Aprire l'IDE di Arduino e aggiungere mediante zip le seguenti librerie:
+* RN2483-Arduino-Library-master
+* OneWire
+* Arduino-Temperature-Control-Library-master
