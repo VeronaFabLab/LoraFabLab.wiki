@@ -93,6 +93,6 @@ Connesso a TTN correttamente
 ```
 Speriamo di esservi stati utili e vi auguriamo di continuare la strada dei Makers
 
-##Enjoy the firmware and make good things
+## Enjoy the firmware and make good things
 
 ###                                Riccardo Bussola
